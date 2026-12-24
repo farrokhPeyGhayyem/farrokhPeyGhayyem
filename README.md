@@ -56,4 +56,4 @@ Alongside my company work, I take on my own projects. If you want a custom Larav
 - **Laravel MVC with Blade:** one simple codebase, a good fit for company sites, shops and admin panels.
 - **React with a Laravel API:** a good fit for app-like interfaces, or when a mobile app will use the same back end.
 
-I can also add payments to your site, build an API for your app, or put an existing Laravel project in order. Send me a few lines about what you need on [Instagram](https://www.instagram.com/farrokhghayyem/).
+I can also add payments to your site, build an API for your app, or put an existing Laravel project in order. Send me a few lines about what you need on [Telegram](https://t.me/farrokhghayyem) or [Instagram](https://www.instagram.com/farrokhghayyem/).
