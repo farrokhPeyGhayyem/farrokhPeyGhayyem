@@ -42,8 +42,8 @@ Every feature is its own module with its own repository, and every request takes
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,mysql,redis,graphql,js,react,tailwind,bootstrap,gitlab,git&theme=dark">
-    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,graphql,js,react,tailwind,bootstrap,gitlab,git&theme=light" alt="PHP, Laravel, MySQL, Redis, GraphQL, JavaScript, React, Tailwind CSS, Bootstrap, GitLab, Git">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg">
+    <img src="./assets/tools-light.svg" alt="PHP, Laravel, MySQL, Redis, GraphQL, JavaScript, React, Tailwind CSS, Bootstrap, GitLab, Git">
   </picture>
 </p>
 
