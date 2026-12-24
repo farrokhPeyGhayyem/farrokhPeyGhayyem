@@ -8,6 +8,10 @@
 I design and build online businesses from the first screen to the database: shops, multi-vendor marketplaces, booking systems and company sites. I do the design, the front end and the back end myself, so you deal with one person for the whole product. Most of my time goes into one modular Laravel platform that runs all of them from a single codebase, where each site switches on only the modules it needs.
 
 <p align="center">
+  <img src="./assets/launch.svg" width="100%" alt="From sketch to launch: I do the design, the front end in Blade or React, and the back end with Laravel">
+</p>
+
+<p align="center">
   <a href="https://www.instagram.com/farrokhghayyem/"><img src="./assets/contact.svg" width="290" alt="Tell me about your project"></a>
 </p>
 
