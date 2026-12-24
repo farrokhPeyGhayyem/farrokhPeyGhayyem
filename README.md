@@ -15,6 +15,28 @@ I design and build online businesses from the first screen to the database: shop
   <a href="https://www.instagram.com/farrokhghayyem/"><img src="./assets/contact.svg" width="290" alt="Tell me about your project"></a>
 </p>
 
+## Live projects
+
+The code is private, but the results are online. I developed the back end of these sites at my company:
+
+<table>
+  <tr>
+    <td width="33%"><a href="https://3mbricks.com"><b>3mbricks</b></a><br>LEGO shop</td>
+    <td width="33%"><a href="https://bricklink.ir"><b>BrickLink Iran</b></a><br>Multi-vendor LEGO marketplace</td>
+    <td width="33%"><a href="https://machy.club"><b>Machy</b></a><br>Online sports court booking</td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="https://techniquecrusher.com"><b>Technique Crusher</b></a><br>Industrial machinery company site</td>
+    <td width="33%"><a href="https://academy.arpamed.ir"><b>Arpamed Academy</b></a><br>Dental training platform</td>
+    <td width="33%"><a href="https://monhanistore.com"><b>Monhani</b></a><br>Sewing ruler shop</td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="https://seenakhl.com"><b>Seenakhl</b></a><br>Wholesale and retail menswear</td>
+    <td width="33%"><a href="https://mina-haghi.com"><b>Mina Haghi</b></a><br>Fashion designer and teacher</td>
+    <td width="33%"><a href="https://sevimmah.com"><b>Sevimmah</b></a><br>Fancy goods shop</td>
+  </tr>
+</table>
+
 ## Where my work lives
 
 If I look inactive on GitHub, it's because I'm coding on my company's private GitLab instead. This is what the last year there looked like:
