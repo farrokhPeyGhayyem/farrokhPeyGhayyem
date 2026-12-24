@@ -17,7 +17,7 @@ I design and build online businesses from the first screen to the database: shop
 
 ## Live projects
 
-The code is private, but the results are online. I developed the back end of these sites at my company:
+Samples from the last three years at Shazin, where I developed the back end. The code is private, but the sites are online:
 
 <table>
   <tr>
@@ -26,16 +26,25 @@ The code is private, but the results are online. I developed the back end of the
     <td width="33%"><a href="https://machy.club"><b>Machy</b></a><br>Online sports court booking</td>
   </tr>
   <tr>
-    <td width="33%"><a href="https://techniquecrusher.com"><b>Technique Crusher</b></a><br>Industrial machinery company site</td>
-    <td width="33%"><a href="https://academy.arpamed.ir"><b>Arpamed Academy</b></a><br>Dental training platform</td>
-    <td width="33%"><a href="https://monhanistore.com"><b>Monhani</b></a><br>Sewing ruler shop</td>
+    <td width="33%"><a href="https://golnarnikandandan.com"><b>Golnar Nikan Dandan</b></a><br>Dental products supplier</td>
+    <td width="33%"><a href="https://techniquecrusher.com"><b>Technique Crusher</b></a><br>Stone-crushing machinery</td>
+    <td width="33%"><a href="https://cibonsazeh.com"><b>Cibon Sazeh Mehr</b></a><br>Structural engineering and EPC</td>
   </tr>
   <tr>
+    <td width="33%"><a href="https://pavanco.ir"><b>Pavan</b></a><br>Filing and archive equipment</td>
     <td width="33%"><a href="https://seenakhl.com"><b>Seenakhl</b></a><br>Wholesale and retail menswear</td>
+    <td width="33%"><a href="https://academy.arpamed.ir"><b>Arpamed Academy</b></a><br>Dental training platform</td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="https://monhanistore.com"><b>Monhani</b></a><br>Sewing ruler shop</td>
     <td width="33%"><a href="https://mina-haghi.com"><b>Mina Haghi</b></a><br>Fashion designer and teacher</td>
     <td width="33%"><a href="https://sevimmah.com"><b>Sevimmah</b></a><br>Fancy goods shop</td>
   </tr>
 </table>
+
+I also developed the back end of Novateb's English site.
+
+**Want to see my newest work?** [Message me on Telegram](https://t.me/farrokhghayyem) and I'll show you.
 
 ## Where my work lives
 
