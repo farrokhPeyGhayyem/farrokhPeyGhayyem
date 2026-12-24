@@ -32,16 +32,17 @@ Samples from the last three years at Shazin, where I developed the back end. The
   </tr>
   <tr>
     <td width="33%"><a href="https://seenakhl.com"><b>Seenakhl</b></a><br>Wholesale and retail menswear</td>
+    <td width="33%"><a href="https://new.novateb.com/en"><b>NovaTeb Pars</b></a><br>Medical and dental biomaterials</td>
     <td width="33%"><a href="https://bricklink.ir"><b>BrickLink Iran</b></a><br>Multi-vendor LEGO marketplace</td>
-    <td width="33%"><a href="https://academy.arpamed.ir"><b>Arpamed Academy</b></a><br>Dental training platform</td>
   </tr>
   <tr>
+    <td width="33%"><a href="https://academy.arpamed.ir"><b>Arpamed Academy</b></a><br>Dental training platform</td>
     <td width="33%"><a href="https://monhanistore.com"><b>Monhani</b></a><br>Sewing ruler shop</td>
     <td width="33%"><a href="https://mina-haghi.com"><b>Mina Haghi</b></a><br>Fashion designer and teacher</td>
-    <td width="33%"><a href="https://sevimmah.com"><b>Sevimmah</b></a><br>Fancy goods shop</td>
   </tr>
   <tr>
-    <td colspan="3" align="center"><b>Want to see my newest work?</b><br><a href="https://t.me/farrokhghayyem">Message me on Telegram</a> and I'll show you.</td>
+    <td width="33%"><a href="https://sevimmah.com"><b>Sevimmah</b></a><br>Fancy goods shop</td>
+    <td colspan="2"><b>Want to see my newest work?</b><br><a href="https://t.me/farrokhghayyem">Message me on Telegram</a> and I'll show you.</td>
   </tr>
 </table>
 
