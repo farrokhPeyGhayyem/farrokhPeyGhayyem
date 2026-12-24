@@ -1,17 +1,59 @@
-### 👋 Hi there! I'm FarrokhPey,
-## a passionate Laravel developer with several years of experience crafting robust web applications.
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Farrokh PeyGhayyem, full-stack developer: design, front end and back end">
+</p>
 
-## About Me
-### - 💻 Laravel Enthusiast: I specialize in Laravel development, leveraging its powerful features to build scalable and efficient applications.
-### - 🌱 Constant Learner: I thrive on learning new technologies and enhancing my skills to stay ahead in the ever-evolving tech landscape.
-### - 🚀 Problem Solver: I enjoy tackling complex challenges and transforming ideas into functional solutions.
-## Skills & Expertise
-- 🔭 Experienced in PHP, Laravel, Livewire, JavaScript, GraphQL, REST API, MySQL, TailWind, Bootstrap, Design Patterns, CSS, and more. Check out my GitHub repo for details!
- 
-[![trophy](https://github-profile-trophy.vercel.app/?username=farrokhPeyGhayyem&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
+> [!NOTE]
+> **Not seeing much activity here? I'm busy on my company's GitLab.** Most of my work happens there, in private repositories, so GitHub shows almost none of it. [See my real activity](#where-my-work-lives).
 
-[//]: # (![GitHub stats]&#40;https://github-readme-stats.vercel.app/api?username=farrokhPeyGhayyem&show_icons=true&count_private=false&#41;)
+I design and build online businesses from the first screen to the database: shops, multi-vendor marketplaces, booking systems and company sites. I do the design, the front end and the back end myself, so you deal with one person for the whole product. Most of my time goes into one modular Laravel platform that runs all of them from a single codebase, where each site switches on only the modules it needs.
 
-![GitHub streak stats](https://streak-stats.demolab.com/?user=farrokhPeyGhayyem)  
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@11.12.0/icons/github.svg' alt='github' height='40'>](https://github.com/farrokhPeyGhayyem)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@11.12.0/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/farrokhghayyem/)
+<p align="center">
+  <a href="https://www.instagram.com/farrokhghayyem/"><img src="./assets/contact.svg" width="290" alt="Tell me about your project"></a>
+</p>
 
+## Where my work lives
+
+If I look inactive on GitHub, it's because I'm coding on my company's private GitLab instead. This is what the last year there looked like:
+
+<p align="center">
+  <img src="./assets/activity.svg" width="100%" alt="Over 4,300 commits, 67 modules, over 5,800 automated tests and over 100 AI agent tools, with a calendar of daily commits over the last year">
+</p>
+
+<sub>Totals since July 2024, counted from the private repositories in December 2026.</sub>
+
+## What I've built
+
+- **Multi-vendor marketplace:** seller accounts, offers and their review, commissions, settlements, and order returns with refunds.
+- **Checkout and payments:** several payment gateways, wallet, discounts, shipping zones and invoices, with row locking so that stock and balances stay correct when orders arrive together.
+- **Shop management for AI assistants:** an MCP server that lets an assistant manage products, content and sales reports, limited to the permissions the site admin grants.
+- **Live sync between two stores:** stock and prices update in both directions over HMAC-signed requests.
+- **Interfaces and admin panels:** I design the screens and build them, in light and dark mode, including a page builder where site owners edit pages, menus, forms and SEO themselves.
+- **Release pipeline:** one command versions the platform and ships it to the chosen sites through GitLab CI, with rollback.
+
+## How I structure code
+
+<p align="center">
+  <img src="./assets/flow.svg" width="100%" alt="A request goes through a single-action controller, the logic layer and a repository to the database, while events and queues handle side work">
+</p>
+
+Every feature is its own module with its own repository, and every request takes the same path through it. That keeps a large codebase predictable: you know where a rule lives before you open the file.
+
+## Tools I use
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,mysql,redis,graphql,js,react,tailwind,bootstrap,gitlab,git&theme=dark">
+    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,graphql,js,react,tailwind,bootstrap,gitlab,git&theme=light" alt="PHP, Laravel, MySQL, Redis, GraphQL, JavaScript, React, Tailwind CSS, Bootstrap, GitLab, Git">
+  </picture>
+</p>
+
+Also Blade, Livewire, Laravel Octane, Sanctum, Pest, REST APIs and MCP.
+
+## Work with me
+
+Alongside my company work, I take on my own projects. If you want a custom Laravel website, I design it, build it and launch it, with the front end that suits you:
+
+- **Laravel MVC with Blade:** one simple codebase, a good fit for company sites, shops and admin panels.
+- **React with a Laravel API:** a good fit for app-like interfaces, or when a mobile app will use the same back end.
+
+I can also add payments to your site, build an API for your app, or put an existing Laravel project in order. Send me a few lines about what you need on [Instagram](https://www.instagram.com/farrokhghayyem/).
